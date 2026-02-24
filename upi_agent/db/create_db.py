@@ -1,5 +1,3 @@
-
-
 import json
 import os
 import random
@@ -91,6 +89,7 @@ if __name__ == "__main__":
     transactions = generate_transactions(200)
     save_to_json(transactions)
     print(" transactions.json is ready for your payment agent!")
+
 
 
 
